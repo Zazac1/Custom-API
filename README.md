@@ -33,7 +33,7 @@ These screenshots show integration tests with development builds of four mods on
 
 ## Build from source
 
-The `main` branch keeps both adapters together so they share a single contract. The `fabric263` and `fabric264` directories contain version-specific code. Use JDK 25 and Gradle 9.8 with Fabric Loom for a development build.
+Use `fabric/26.4` (the default branch) for Minecraft 26.4 and `fabric/26.3` for Minecraft 26.3. Both branches share the same source tree for this beta so the two adapters use one contract and test suite. Select the target explicitly with `-Pmc` as shown below. Gradle defaults to 26.4 on both branches. The `fabric263` and `fabric264` directories contain version-specific code. Use JDK 25 and Gradle 9.8 with Fabric Loom for a development build.
 
 ```sh
 gradle -Pmc=26.3 build
