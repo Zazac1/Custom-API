@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "customapi",
+  "version": "1.0.0-rc.2+26.3",
+  "name": "Custom API",
+  "authors": [
+    "Zazac1"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "fr.zazac1.customapi.fabric.ClientApi"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "customapi.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "custom": {
+    "customapi:protocol": 1
+  },
+  "icon": "assets/customapi/icon.png"
+}

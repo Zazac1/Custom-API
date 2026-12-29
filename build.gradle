@@ -1,0 +1,32 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.19.7'
+}
+
+def game = providers.gradleProperty('mc').getOrElse('26.4')
+def loaders = ['26.3':'0.19.5', '26.4':'0.20.1']
+if (!loaders.containsKey(game)) throw new GradleException('Choose -Pmc=26.3 or -Pmc=26.4')
+group = 'fr.zazac1'
+version = '1.0.0-rc.2+' + game
+layout.buildDirectory = layout.projectDirectory.dir("build/${game}")
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${game}"
+    implementation "net.fabricmc:fabric-loader:${loaders[game]}"
+}
+def parts = ['core', 'menu', 'fabric', 'fabric' + game.replace('.', '')]
+sourceSets.main.java.setSrcDirs(parts.collect { it + '/src/main/java' })
+sourceSets.main.resources.setSrcDirs(parts.collect { it + '/src/main/resources' })
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.withType(Jar).configureEach {
+    from('LICENSE')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

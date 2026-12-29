@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "fr.zazac1.customapi.fabric.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "Menus",
+    "Keyboard"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

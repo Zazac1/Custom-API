@@ -1,0 +1,4 @@
+891e5f2e32876e575c555b93a001348862e8c3e45a04d2708a3d8c4f25a51866  customapi-1.0.0-rc.2+26.3.jar
+3c54dc42a311ec9927341ba870195121da9fbaf4cc0abea90ba81d1a684a4aa5  sources/customapi-1.0.0-rc.2+26.3-sources.jar
+026773034c5b80c3de54db95b5db99747eb346a80256fc4edd8a74ce50666b61  customapi-1.0.0-rc.2+26.4.jar
+c3430915b1f0e0a14f4b6ba4db78c7f851bbf8e040dc67ea096fc0fbb96d2a84  sources/customapi-1.0.0-rc.2+26.4-sources.jar

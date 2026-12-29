@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the original RC2 bytes for reproducible source archives.
+LICENSE -text !eol whitespace=cr-at-eol
+core/src/main/java/fr/zazac1/customapi/Key.java -text !eol whitespace=cr-at-eol
